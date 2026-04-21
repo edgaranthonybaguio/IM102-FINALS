@@ -1,0 +1,166 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 28px;
+}
+
+/* Label */
+label {
+    display: block;
+    margin: 15px 0 8px 0;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #5563d1;
+}
+
+/* Link */
+a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Message */
+p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+p[style*="color:red"] {
+    color: #d32f2f !important;
+    background: #ffebee;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+p[style*="color:green"] {
+    color: #388e3c !important;
+    background: #e8f5e9;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Dashboard */
+.dashboard {
+    text-align: center;
+    max-width: 500px;
+}
+
+.dashboard p {
+    margin: 15px 0;
+    color: #555;
+    font-size: 16px;
+}
+
+.logout-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #667eea;
+    color: white;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.logout-link:hover {
+    background: #5563d1;
+    text-decoration: none;
+}
+
+.btn-logout:hover{
+background:linear-gradient(135deg,#162d5a,#1f3d6f);
+text-decoration:none;
+box-shadow:0 5px 15px rgba(42,82,152,0.3);
+}
+
+/* Paragraph styling for registration links */
+p{
+margin-top:20px;
+color:#555;
+text-align:center;
+}
+
+.logout{
+display:inline-block;
+margin-top:20px;
+padding:10px 20px;
+background:#ff4d4d;
+color:white;
+border-radius:5px;
+}
+
+.logout:hover{
+background:#e63c3c;
+}
